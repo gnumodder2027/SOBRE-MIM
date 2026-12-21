@@ -1,14 +1,24 @@
 🦊 GNU MODDER
 
-<h3 align="center">INNOVATION · ARTIFICIAL INTELLIGENCE · CYBERSECURITY · DEVELOPMENT</h3><p align="center">
+<h3 align="center">
+  ARTIFICIAL INTELLIGENCE · CYBERSECURITY · DEVELOPMENT
+</h3>
+
+<p align="center">
   <img src="https://img.shields.io/badge/PROJECT-GNU%20MODDER-00e600?style=for-the-badge&logo=gnu&logoColor=black" />
   <img src="https://img.shields.io/badge/FOCUS-TECHNOLOGY-00d9ff?style=for-the-badge" />
   <img src="https://img.shields.io/badge/STATUS-ACTIVE-success?style=for-the-badge" />
-</p><p align="center">
-  <img src="supun-new.png" width="180" alt="GNU MODDER Logo"/>
-</p><p align="center">
+</p>
+
+<p align="center">
+  <img src="./logo.png" width="350" alt="GNU MODDER Logo"/>
+</p>
+
+<p align="center">
   <b>Building technology. Exploring possibilities. Creating the future.</b>
-</p>---
+</p>
+
+---
 
 👋 Welcome to GNU MODDER!
 
